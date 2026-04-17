@@ -1,3 +1,4 @@
+import './App.css';
 import Navbar from "./component/Navbar";
 import { motion } from "framer-motion";
 
